@@ -2,6 +2,16 @@
 
 An MCP (Model Context Protocol) server that enables Claude and Gemini CLI to interact with Hummingbot for automated cryptocurrency trading across multiple exchanges.
 
+## ETCswap Support
+
+This branch includes support for [ETCswap](https://etcswap.org), the leading DEX on Ethereum Classic:
+
+- **Natural Language Trading**: "Swap 1 ETC for USC on ETCswap"
+- **Liquidity Management**: "Add liquidity to the ETC-USC pool"
+- **Balance Queries**: "Check my ETC wallet balance"
+
+See [docs/etcswap/](docs/etcswap/) for usage examples and setup instructions.
+
 ## Installation & Configuration
 
 ### Option 1: Using uv (Recommended for Development)
@@ -13,10 +23,13 @@ An MCP (Model Context Protocol) server that enables Claude and Gemini CLI to int
 
 2. **Clone and install dependencies**:
    ```bash
-   git clone https://github.com/hummingbot/mcp
-   cd mcp
+   git clone https://github.com/etcswap/hummingbot-mcp.git
+   cd hummingbot-mcp
+   git checkout etcswap
    uv sync
    ```
+
+   > **Note:** This uses the ETCswap fork. Once merged upstream, use `https://github.com/hummingbot/mcp.git`.
 
 3. **Create a .env file**:
    ```bash
